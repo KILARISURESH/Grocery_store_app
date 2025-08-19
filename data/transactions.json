@@ -1,0 +1,19 @@
+{
+  "1": {
+    "items": [
+      {
+        "product": "Apple",
+        "qty": 2,
+        "unit_price": 10,
+        "total": 21.0
+      },
+      {
+        "product": "Milk",
+        "qty": 1,
+        "unit_price": 30,
+        "total": 30.6
+      }
+    ],
+    "grand_total": 51.6
+  }
+}
